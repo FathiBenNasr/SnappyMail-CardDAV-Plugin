@@ -1,7 +1,7 @@
 # Captures — le carnet d'adresses
 
 Engendrées par le banc navigateur, jamais prises à la main, sur **banc-fastmail** avec le compte de
-démonstration `kbt` (contacts fictifs de la vitrine) ; rien n'est écrit dans le compte.
+démonstration `kbt` (contacts fictifs de la vitrine) ; rien n'est écrit dans le compte. Les contacts portant une adresse hors `.example` (la propre adresse du compte) sont retirés de l'affichage avant la capture.
 
 | Image | Ce qu'elle montre |
 |---|---|
